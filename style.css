@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    font-size: 25px;
+}
+
+body{
+    font-weight: 200;
+    font-size: 1em;
+    background-color: hsl(200, 57%, 12%);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header{
+    background-color: hsl(34, 36%, 87%);
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.33em 1.67em;
+}
+.logo{
+   text-decoration: none; 
+   font-weight: 700;
+   font-size: 1em;
+   color: black;
+}
+.nav a{
+    text-decoration: none;
+    font-size: 0.833em;
+    padding-left: 0.5em;
+    color: black;
+}
+.nav a:hover{
+    color:hsl(201, 40%, 25%) ;
+}
+section{
+    padding: 2.33em 0.67em;
+}
+.main{
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+}
+.main h2{
+    color: beige;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+.main h2 span{
+    color: hsl(201, 40%, 22%);
+    font-size: 1.5em;
+    font-weight: 500;
+}
+.main h3{
+    color: beige;
+    font-size: 1em;
+    font-weight: 400;
+    width: 100%;
+    height: 5em;
+    margin-top: 0.33em;
+    margin-bottom: 2.5em;
+}
+#home h3{
+    color: beige;
+    font-size: 1em;
+    font-weight: 400;
+    width: 100%;
+    height: 5em;
+    margin-top: 0.33em;
+    margin-bottom: 2.5em;
+}
+.main-button{
+    color: beige;
+    background-color: hsl(201, 40%, 25%);
+    text-decoration: none;
+    font-weight: 400;
+    display: inline-block;
+    padding: 0.33em 0.67em;
+    text-align: center;
+    border-radius: 0.33em;
+    margin-bottom: 1em;
+    transition: 0.6s ease;
+}
+.main-button:hover{
+    background-color: hsl(201, 40%, 18%);
+    transform: scale(1.1,1.1);
+}
+.social a{
+    color: beige;
+    font-size: 1.33em;
+    padding-right: 0.33em;
+}
+#about-track {
+    color: beige;
+    text-align: center;
+    padding-bottom: 0.33em; 
+}
+.slide{
+    padding-top: 0.33em;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    text-align: center;
+    color: beige;
+}
+.card{
+    background-color: hsl(201, 40%, 25%);
+    width: 8.33em;
+    border-radius: 0.33em;
+    padding: 0.33em 0.67em;
+    margin: 1.33em;
+}
+.card:hover{
+    transform: scale(1.2,1.1);
+    transition: 0.7s ease;
+}
+.info h3{
+    text-align: center;
+    color: hsl(201, 40%, 10%);
+}
+#about-me {
+    color: beige;
+    text-align: center;
+    padding: 0.33em;
+}
+#about-me p {
+    background-color: hsl(201, 40%, 25%);
+    color: beige; 
+    text-align: center; 
+    padding: 0.83em 0.67em; 
+    border-radius: 0.33em; 
+    margin: 1em auto; 
+    width: 26.67em;
+}
+#service{
+    text-align: center;
+    color: beige;
+}
+.main h3{
+    text-align: center;
+    font-size: 1.67em;
+    color: beige;
+}
+fieldset{
+    background-color:  hsl(34, 36%, 87%); 
+    border: 0.067em solid hsla(201, 40%, 25%, 0.6); 
+    border-radius: 0.5em;
+    padding: 1.33em 1em;
+    width: 23.33em; 
+    margin: 1em auto; 
+    box-shadow: 0 0.13em 0.5em rgba(0, 0, 0, 0.2); 
+    margin-top: 1.67em;
+}
+legend {
+    font-size: 0.33em;
+    font-weight: bold;
+    color:hsl(201, 40%, 25%);
+    padding: 0 0.33em;
+}
+fieldset h4 b{
+    color :hsl(201, 40%, 25%);
+    margin-bottom: 0.33em;
+}
+fieldset label {
+    display: block;
+    margin-top: 0.33em;
+    font-weight: bold;
+    color:hsl(201, 40%, 25%);
+}
+fieldset input[type="text"],
+fieldset input[type="number"],
+fieldset input[type="url"],
+fieldset textarea {
+    width: 100%;
+    padding: 0.27em;
+    margin-top: 0.17em;
+    border: 0.033em solid #cfc3c3;
+    border-radius: 0.27em;
+    font-size: 0.53em;
+}
+fieldset input[type="submit"] {
+    margin-top: 0.5em;
+    padding: 0.33em 0.67em;
+    background-color: hsl(201, 40%, 25%);
+    color: white;
+    border: none;
+    border-radius: 0.27em;
+    cursor: pointer;
+    font-size: 0.53em;
+}
+fieldset input[type="submit"]:hover {
+    background-color: hsl(201, 40%, 30%);
+}
+.footer{
+    background-color: hsl(34, 36%, 87%);
+    color: black;
+    padding: 0.5em;
+    display: flex;
+    justify-content: space-between;
+}
+.footer .social a i{
+    color: black ;
+    font-size: 1em;
+    padding: 0.33em;
+}
+.footer span{
+    color: hsl(201, 40%, 25%);
+}
+@media (max-width: 1024px) {
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90%;
+        margin: 0.33em 0;
+    }
+}
+@media (max-width: 768px) {
+    #home {
+        padding-top: 3.33em;
+    }
+    header {
+        flex-direction: column;
+        padding: 0.33em;
+        text-align: center;
+    }
+    .nav {
+        flex-direction: column;
+        align-items: center;
+    }
+     .nav a {
+        padding: 0.27em 0;
+        font-size: 0.6em;
+    }
+    .main {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main h2 {
+        font-size: 0.87em;
+    }
+    .main h3 {
+        font-size: 0.6em;
+    }
+    #about-me p,
+    fieldset {
+        width: 95%;
+    }
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.33em;
+    }
+}
+@media (max-width: 480px) {
+    .main h2 {
+        font-size: 0.73em;
+    }
+    .main-button {
+        font-size: 0.47em;
+        padding: 0.27em 0.5em;
+    }
+    .footer .social a i {
+        font-size: 0.67em;
+}
+}
